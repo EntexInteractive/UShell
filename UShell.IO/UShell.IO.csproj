@@ -7,6 +7,7 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <PackageReference Include="Serilog" Version="4.4.1" />
       <ProjectReference Include="..\UShell.Core\UShell.Core.csproj" />
     </ItemGroup>
 
